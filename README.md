@@ -1,3 +1,3 @@
 # Doorsturen
 
-engels-op-niveau.nl stuurt bezoekers door naar https://engelsopniveau.nl (GitHub Pages).
+engels-op-niveau.nl stuurt bezoekers door naar https://op-niveau.nl (GitHub Pages).
